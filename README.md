@@ -70,6 +70,8 @@ Errors throw `SpecStreamError` with the HTTP `status` and the message read from 
 // Bing: any client whose endpoint is https://api.specstream.ai
 ```
 
+With a made up key, exa-js 2.29.0 and @mendable/firecrawl-js 4.57.0 set this way both reach SpecStream and get its 401, so a real key is the only change left.
+
 ## Test
 
 ```bash
