@@ -1,0 +1,13 @@
+{
+  "name": "node-typescript-specstream-dropin",
+  "version": "1.0.0",
+  "description": "Zero dependency Node 22+ TypeScript client for the Tavily, Exa, Serper, SerpApi, Firecrawl, Google CSE and Bing v7 drop-in routes of SpecStream",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "exports": "./src/specstream-dropin.ts",
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "live-check": "node examples/live-check.ts"
+  }
+}
